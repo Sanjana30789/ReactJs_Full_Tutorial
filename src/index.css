@@ -1,0 +1,30 @@
+body{
+  background-color: black;
+  color: azure;
+}
+
+body::-webkit-scrollbar{
+  display: none;
+}
+
+.hovereffect{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  transition: 0.5s ease;
+}
+
+.hovereffect img{
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+  transform: translateZ(0);
+}
+
+.hovereffect:hover img{
+transform: scale(1,1) translate(40px);
+}
